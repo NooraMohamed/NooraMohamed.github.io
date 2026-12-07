@@ -1,0 +1,34 @@
+[
+ {
+  "start": 6.35,
+  "end": 7.23,
+  "text": "Let's cut that for now.",
+  "words": [
+   {
+    "w": " Let's",
+    "start": 6.35,
+    "end": 6.43
+   },
+   {
+    "w": " cut",
+    "start": 6.43,
+    "end": 6.61
+   },
+   {
+    "w": " that",
+    "start": 6.61,
+    "end": 6.81
+   },
+   {
+    "w": " for",
+    "start": 6.81,
+    "end": 7.03
+   },
+   {
+    "w": " now.",
+    "start": 7.03,
+    "end": 7.23
+   }
+  ]
+ }
+]

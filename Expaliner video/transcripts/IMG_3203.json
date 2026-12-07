@@ -1,0 +1,75 @@
+[
+ {
+  "start": 2.2,
+  "end": 3.52,
+  "text": "Should we ask?",
+  "words": [
+   {
+    "w": " Should",
+    "start": 2.2,
+    "end": 3.0
+   },
+   {
+    "w": " we",
+    "start": 3.0,
+    "end": 3.12
+   },
+   {
+    "w": " ask?",
+    "start": 3.12,
+    "end": 3.52
+   }
+  ]
+ },
+ {
+  "start": 4.22,
+  "end": 4.64,
+  "text": "That's cool.",
+  "words": [
+   {
+    "w": " That's",
+    "start": 4.22,
+    "end": 4.38
+   },
+   {
+    "w": " cool.",
+    "start": 4.38,
+    "end": 4.64
+   }
+  ]
+ },
+ {
+  "start": 5.56,
+  "end": 5.94,
+  "text": "Don't do that.",
+  "words": [
+   {
+    "w": " Don't",
+    "start": 5.56,
+    "end": 5.66
+   },
+   {
+    "w": " do",
+    "start": 5.66,
+    "end": 5.8
+   },
+   {
+    "w": " that.",
+    "start": 5.8,
+    "end": 5.94
+   }
+  ]
+ },
+ {
+  "start": 7.4,
+  "end": 8.12,
+  "text": "No?",
+  "words": [
+   {
+    "w": " No?",
+    "start": 7.4,
+    "end": 8.12
+   }
+  ]
+ }
+]

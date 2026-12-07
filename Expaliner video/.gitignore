@@ -1,0 +1,10 @@
+.tools/
+node_modules/
+.DS_Store
+# raw footage and downloaded references (large)
+*.MOV
+*.mov
+*.mp4
+links/
+# regenerable frames
+reference/frames/

@@ -1,0 +1,158 @@
+[
+ {
+  "start": 0.59,
+  "end": 3.05,
+  "text": "We've got the coast in the United States, that's the conclusion.",
+  "words": [
+   {
+    "w": " We've",
+    "start": 0.59,
+    "end": 0.93
+   },
+   {
+    "w": " got",
+    "start": 0.93,
+    "end": 0.99
+   },
+   {
+    "w": " the",
+    "start": 0.99,
+    "end": 1.13
+   },
+   {
+    "w": " coast",
+    "start": 1.13,
+    "end": 1.37
+   },
+   {
+    "w": " in",
+    "start": 1.37,
+    "end": 1.61
+   },
+   {
+    "w": " the",
+    "start": 1.61,
+    "end": 1.77
+   },
+   {
+    "w": " United",
+    "start": 1.77,
+    "end": 1.97
+   },
+   {
+    "w": " States,",
+    "start": 1.97,
+    "end": 2.43
+   },
+   {
+    "w": " that's",
+    "start": 2.43,
+    "end": 2.71
+   },
+   {
+    "w": " the",
+    "start": 2.71,
+    "end": 2.73
+   },
+   {
+    "w": " conclusion.",
+    "start": 2.73,
+    "end": 3.05
+   }
+  ]
+ },
+ {
+  "start": 5.72,
+  "end": 6.44,
+  "text": "Change the cover.",
+  "words": [
+   {
+    "w": " Change",
+    "start": 5.72,
+    "end": 6.02
+   },
+   {
+    "w": " the",
+    "start": 6.02,
+    "end": 6.28
+   },
+   {
+    "w": " cover.",
+    "start": 6.28,
+    "end": 6.44
+   }
+  ]
+ },
+ {
+  "start": 7.7,
+  "end": 10.06,
+  "text": "We've got the last one, so we'll see if we can enjoy it.",
+  "words": [
+   {
+    "w": " We've",
+    "start": 7.7,
+    "end": 7.94
+   },
+   {
+    "w": " got",
+    "start": 7.94,
+    "end": 7.98
+   },
+   {
+    "w": " the",
+    "start": 7.98,
+    "end": 8.1
+   },
+   {
+    "w": " last",
+    "start": 8.1,
+    "end": 8.22
+   },
+   {
+    "w": " one,",
+    "start": 8.22,
+    "end": 8.44
+   },
+   {
+    "w": " so",
+    "start": 8.58,
+    "end": 8.74
+   },
+   {
+    "w": " we'll",
+    "start": 8.74,
+    "end": 9.24
+   },
+   {
+    "w": " see",
+    "start": 9.24,
+    "end": 9.24
+   },
+   {
+    "w": " if",
+    "start": 9.24,
+    "end": 9.5
+   },
+   {
+    "w": " we",
+    "start": 9.5,
+    "end": 9.5
+   },
+   {
+    "w": " can",
+    "start": 9.5,
+    "end": 9.64
+   },
+   {
+    "w": " enjoy",
+    "start": 9.64,
+    "end": 9.94
+   },
+   {
+    "w": " it.",
+    "start": 9.94,
+    "end": 10.06
+   }
+  ]
+ }
+]
