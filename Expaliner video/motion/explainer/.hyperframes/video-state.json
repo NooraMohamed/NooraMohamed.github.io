@@ -1,0 +1,335 @@
+{
+  "version": 1,
+  "historyId": "6218a5b5-f78c-41aa-aba7-5b0154e590da",
+  "currentRevision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/97/97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "43d885290dd040073fe7488082723a705e10739051b1bef6470815dc5b5c3dd1",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/43/43d885290dd040073fe7488082723a705e10739051b1bef6470815dc5b5c3dd1"
+    },
+    "make_captions.py": {
+      "hash": "e5dbc05661102b4d4f8e8b078d4c9d6849b10632c4988ce01f2b5aadcb0ca9dc",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/e5/e5dbc05661102b4d4f8e8b078d4c9d6849b10632c4988ce01f2b5aadcb0ca9dc"
+    },
+    "meta.json": {
+      "hash": "afe2d2396b7d96227ab8cf9f7bd88b5b1eec46885c28b3f5424d9df29335967e",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/af/afe2d2396b7d96227ab8cf9f7bd88b5b1eec46885c28b3f5424d9df29335967e"
+    },
+    "package.json": {
+      "hash": "f0d56db193d462189855f1d8032b98bdc43c184458b2bf368bd152ae5312fa10",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/f0/f0d56db193d462189855f1d8032b98bdc43c184458b2bf368bd152ae5312fa10"
+    },
+    "assets/rough_cut.mp4": {
+      "hash": "4cc68e7c17c83d573842c889f0eee7d0933b14df08fe16543b1d25d18d7d0263",
+      "content": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/4c/4cc68e7c17c83d573842c889f0eee7d0933b14df08fe16543b1d25d18d7d0263"
+    }
+  },
+  "revisions": {
+    "402c8a7b-4712-4c1c-861f-4dd4539e6ee9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796668495665,
+      "endedAt": 1796668495672,
+      "files": {
+        "index.html": {
+          "before": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/8d/8d539df301fe0f7f6e6e056b3f84a807c6838ef929eb2f79ea0667e4ac08cda4",
+          "after": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/43/43d885290dd040073fe7488082723a705e10739051b1bef6470815dc5b5c3dd1"
+        },
+        "make_captions.py": {
+          "before": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/19/19a013c1f4f6a05fa0c4b962aebbb258eaa08a13ccec9ad228545371cf569d26",
+          "after": "/Users/nm/.cache/hyperframes/history/6218a5b5-f78c-41aa-aba7-5b0154e590da/blobs/e5/e5dbc05661102b4d4f8e8b078d4c9d6849b10632c4988ce01f2b5aadcb0ca9dc"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+      "id": "b30a733f-e1f0-4948-868f-8c9a04c5f201"
+    },
+    "revisions": {
+      "402c8a7b-4712-4c1c-861f-4dd4539e6ee9": [
+        {
+          "id": "b30a733f-e1f0-4948-868f-8c9a04c5f201",
+          "scope": "project",
+          "report": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/checks/b30a733f-e1f0-4948-868f-8c9a04c5f201.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796668519883,
+          "contentHash": "3f93c9fb288fb3f97dd7efd61996879203d9aa8258cbe488c2bcf1a3ec96738b",
+          "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+          "inputFingerprint": "54dfe437d14106f3c9ad8676abba738b2ad7ce9daa8d6afad7eda90a517b27e0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "4906e103-6711-4581-9b07-fb836b1f9f52",
+        "scope": "project",
+        "report": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/checks/4906e103-6711-4581-9b07-fb836b1f9f52.json",
+        "metadata": {
+          "ok": true,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796668452565,
+        "contentHash": "8852bffd137b6ee03b77c880d166fdd708cf34f1557e79ba6d3e341b5a554869",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+      "id": "545861ba-d710-4e43-9c43-1dc3e2b26ebe-2"
+    },
+    "revisions": {
+      "402c8a7b-4712-4c1c-861f-4dd4539e6ee9": [
+        {
+          "scope": "full",
+          "id": "545861ba-d710-4e43-9c43-1dc3e2b26ebe-0",
+          "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/01b93658-71ff-43c2-8bb2-a7e37d01dc23/frame-00-at-50s.png",
+          "time": 50,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796668531917,
+          "contentHash": "ad64040d869b30efda7679fa40fa56a35bcf4b8cbd9f0d3c90d0df8818a554f7",
+          "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+          "inputFingerprint": "54dfe437d14106f3c9ad8676abba738b2ad7ce9daa8d6afad7eda90a517b27e0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "545861ba-d710-4e43-9c43-1dc3e2b26ebe-1",
+          "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/01b93658-71ff-43c2-8bb2-a7e37d01dc23/frame-01-at-50.01s.png",
+          "time": 50.01,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796668531917,
+          "contentHash": "eacb2bac91b5a06b55434873328abe8cb3ec0b6d246cd2de0467ffa626072617",
+          "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+          "inputFingerprint": "54dfe437d14106f3c9ad8676abba738b2ad7ce9daa8d6afad7eda90a517b27e0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "545861ba-d710-4e43-9c43-1dc3e2b26ebe-2",
+          "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/01b93658-71ff-43c2-8bb2-a7e37d01dc23/frame-02-at-83.55s.png",
+          "time": 83.55,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796668531917,
+          "contentHash": "54d3f2a60b4fc688b3eff5a24968365c3baf7adce0333f7437d511a684979c53",
+          "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9",
+          "inputFingerprint": "54dfe437d14106f3c9ad8676abba738b2ad7ce9daa8d6afad7eda90a517b27e0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-0",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-00-at-1s.png",
+        "time": 1,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "69401b2a6c8440e597d88fdc0aa3892f41198a191a4ee8d710a3f18b55891106",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-1",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-01-at-8s.png",
+        "time": 8,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "79d3f985381f7e2117978623f6b9106792d4f4a2fa27a5f158f53fcb852ddff0",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-2",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-02-at-24s.png",
+        "time": 24,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "987d63d1c2ceeb5cba3aac8849c81b6d96a33142cf20931a7e0d732215962fb6",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-3",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-03-at-50s.png",
+        "time": 50,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "70aefa1ac1515cc0dfd47c6b3dcb0e1645406be61d9d064e6ec1d7d2166b6d93",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-4",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-04-at-76s.png",
+        "time": 76,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "caf95edf073206cfbe59505e0384d2e451d05c1fbf6b321c95aee662d193913d",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "scope": "full",
+        "id": "06800b7b-3818-4a55-b1d9-9d6504a1ae7e-5",
+        "image": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/motion/explainer/.hyperframes/artifacts/snapshots/4e43ae09-c33b-4266-b579-d473c0dce4af/frame-05-at-83.55s.png",
+        "time": 83.55,
+        "metadata": {
+          "width": 1080,
+          "height": 1920,
+          "zoomScale": 1,
+          "browserGpuMode": "auto",
+          "warnings": [],
+          "partial": false
+        },
+        "createdAt": 1796668474862,
+        "contentHash": "54d3f2a60b4fc688b3eff5a24968365c3baf7adce0333f7437d511a684979c53",
+        "revision": null,
+        "inputFingerprint": "6e0bdbb43dfc075b1a97bb1596f74fb04c8f1a935100bcab277d14caa4a2f377",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  }
+}
