@@ -331,5 +331,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "a75f119d-7cd4-4691-80ee-5cbfb5b73084",
+      "completedAt": 1796668922631,
+      "output": "/Users/nm/Documents/JOUR 304/NooraMohamed.github.io/Expaliner video/rough_cut_captions.mp4",
+      "status": "completed",
+      "revision": "402c8a7b-4712-4c1c-861f-4dd4539e6ee9"
+    },
+    "retainedRevisions": [
+      "402c8a7b-4712-4c1c-861f-4dd4539e6ee9"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
